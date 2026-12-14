@@ -1,5 +1,5 @@
 # 🦈 About Me:
-Software Engineer at Barclays. <br><br>Educated at Codeclan, with a background in clinical data management.
+Software Engineer at Barclays - primarily working with Kafka. <br><br>Educated at Codeclan, with a background in clinical data management.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ajcdc627/) 
